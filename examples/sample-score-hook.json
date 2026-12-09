@@ -1,0 +1,19 @@
+{
+  "score": 1.75,
+  "verdict": "strong",
+  "probabilities": {
+    "0": 0.07819560762173736,
+    "1": 0.2911854802651329,
+    "2": 0.43260741853663043,
+    "3": 0.19801149357649936
+  },
+  "engine": "gemini-decision-1",
+  "latencyMs": 143,
+  "_meta": {
+    "endpoint": "https://plucklive.com/api/tools/score-hook",
+    "hook": "Stop scrolling — this serum sold out 3 times",
+    "product": "vitamin C serum",
+    "fetchedAtUtc": "2026-12-09T07:53:51.290Z",
+    "note": "Live response from plucklive.com — free /api/tools/score-hook endpoint, no key, no payment."
+  }
+}
